@@ -1,0 +1,11 @@
+[project]
+name = "wifi-coverage-heatmap-survey"
+version = "0.1.0"
+description = "Wi-Fi survey lab that transforms synthetic x/y/RSSI measurements into a coverage heatmap and weak-zone report."
+requires-python = ">=3.11"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Alberto Mateus P. da Gama" }]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
